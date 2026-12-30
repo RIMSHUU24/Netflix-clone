@@ -1,0 +1,329 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+}
+
+/* Navbar */
+
+nav {
+    height: 100px;
+    width: 80%;
+    margin: auto;
+    padding-top: 25px;
+}
+
+.logo {
+    color: #e50914;
+    font-size: 40px;
+    font-weight: bold;
+    display: inline-block;
+    /* background-image: url(https://w7.pngwing.com/pngs/26/116/png-transparent-netflix-logo-netflix-television-show-streaming-media-film-netflix-logo-television-text-trademark-thumbnail.png);  */
+}
+
+.nav-buttons {
+    float: right;
+}
+
+button {
+    cursor: pointer;
+}
+
+.language {
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    padding: 10px 18px;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+.signin {
+    background-color: #e50914;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 4px;
+    margin-left: 10px;
+    font-weight: bold;
+}
+
+/* Hero Section */
+
+.hero {
+    text-align: center;
+    margin-top: 115px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    font-weight: bold;
+    line-height: 1.25;
+}
+
+.hero h3 {
+    font-size: 20px;
+    margin-top: 18px;
+}
+
+.hero p {
+    font-size: 16px;
+    margin-top: 35px;
+}
+
+/* Email Box */
+
+.email-box {
+    margin-top: 20px;
+}
+
+.email-box input {
+    width: 365px;
+    height: 56px;
+    background-color: rgba(0,0,0,0.6);
+    border: 1px solid gray;
+    border-radius: 4px;
+    padding: 15px;
+    font-size: 16px;
+    color: white;
+}
+
+.email-box button {
+    height: 56px;
+    padding: 0 25px;
+    background-color: #e50914;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 22px;
+    font-weight: bold;
+    margin-left: 5px;
+}
+.main {
+    height: 700px;
+
+    background-image: url("image.png");
+
+    background-size: cover;
+    background-position: center;
+} 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* TRENDING SECTION */
+
+.trending-section {
+    padding: 35px 11%;
+    position: relative;
+    border-top: 3px solid #e50960;
+    border-radius: 50% 50% 0 0;
+    background: radial-gradient(ellipse at top, #101b3c, black 65%);
+}
+
+.trending-section h2 {
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+.movie-container {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    position: relative;
+    padding: 0 20px;
+}
+
+.movie {
+    position: relative;
+    flex-shrink: 0;
+}
+
+.movie img {
+    width: 180px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 9px;
+    display: flex;
+
+}
+
+.movie span {
+    position: absolute;
+    bottom: -10px;
+    left: -18px;
+    font-size: 100px;
+    font-weight: bold;
+    color: black;
+    -webkit-text-stroke: 2px white; 
+}
+
+.next {
+    background-color: #222;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 35px;
+    padding: 15px 10px;
+    cursor: pointer;
+}
+
+ /* REASONS SECTION  */
+
+
+.reasons-section {
+    padding: 35px 11%;
+}
+
+.reasons-section h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.reasons-container { 
+    gap: 15px;
+    display: flex;
+}
+.reason-card {
+    flex: 1;
+    min-height: 220px;
+    padding: 25px 18px;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #192044, #260f29);
+}
+
+.reason-card h3 {
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.reason-card p {
+    color: #bcbccc;
+    line-height: 1.5;
+    font-size: 15px;
+}  
+
+
+/* FAQ SECTION */
+
+.faq-section {
+    padding: 40px 11%;
+    background-color: black;
+    color: white;
+}
+
+.faq-section h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.faq-container {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.faq-container details {
+    background-color: #2d2d2d;
+    padding: 25px;
+    cursor: pointer;
+}
+
+.faq-container summary {
+    font-size: 22px;
+    list-style: none;
+    cursor: pointer;
+}
+
+.faq-container summary::after {
+    content: "+";
+    float: right;
+    font-size: 30px;
+}
+
+.faq-container details[open] summary::after {
+    content: "×";
+}
+
+.faq-container details p {
+    font-size: 18px;
+    line-height: 1.5;
+    margin-top: 20px;
+    color: white;
+}
+.email-box{
+    text-align: center;
+}
+p{
+    text-align: center;
+}
+
+/* FOOTER */
+
+.footer {
+    background-color: black;
+    color: #b3b3b3;
+    padding: 60px 11%;
+}
+
+.questions {
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+.questions a {
+    color: #b3b3b3;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    width: 23%;
+    gap: 18px;
+}
+
+.footer-column a {
+    color: #b3b3b3;
+    font-size: 14px;
+}
+
+.language {
+    margin-top: 35px;
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    border: 1px solid gray;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.netflix-india {
+    margin-top: 30px;
+    font-size: 14px;
+}
+
+.recaptcha {
+    margin-top: 35px;
+    font-size: 13px;
+    color: gray;
+}
